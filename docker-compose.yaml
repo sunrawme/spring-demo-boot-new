@@ -112,6 +112,9 @@ services:
   empms-frontend:
     build:
       context: frontend/
+
+    ports:
+      - "3000:3000"
     labels:
       - "traefik.enable=true"
       - "traefik.http.routers.empms-frontend.rule=Host(`ot-microservices.opstree.com`) && PathPrefix(`/`)"

@@ -1,4 +1,4 @@
-FROM maven:latest as builder
+FROM maven:3.9.9-eclipse-temurin-17 AS builder
 MAINTAINER Opstree Solutions
 WORKDIR /java/
 COPY pom.xml /java/
